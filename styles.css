@@ -1,0 +1,17 @@
+:root {
+  --bg: #0f1216;
+  --card: #151922;
+  --text: #e8ecf1;
+  --muted: #a9b3c1;
+  --accent: #7cc5ff;
+  --accent-2: #f7a23b;
+  --border: #2a3240;
+}
+
+body { margin:0; font-family: Inter, sans-serif; background: var(--bg); color: var(--text); }
+a { color: var(--accent); text-decoration:none; }
+a:hover { text-decoration:underline; }
+
+.nav { display:flex; justify-content:space-between; align-items:center; padding:14px 20px; }
+.nav-links { list-style:none; display:flex; gap:18px; }
+.nav-toggle { display:none
